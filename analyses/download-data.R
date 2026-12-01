@@ -66,6 +66,9 @@ dl_wildfinder_data(filename = "wildfinder-ecoregions_species.csv")
 file_names<- c("wildfinder-mammals_list.csv","wildfinder-ecoregions_list.csv","wildfinder-ecoregions_species.csv")
 
 
-for (i in file_names) {
+for (i in file_names) { coucou
   dl_wildfinder_data(filename = i)
 }
+
+
+#trying modifications
