@@ -1,5 +1,5 @@
 ---
-title: "Tartuffo pizza"
+title: "Pistaccio pizza"
 format: "html"
 ---
 
@@ -10,5 +10,7 @@ The tartuffo pizza is an amazing cream-based pizza, that will make you salivate 
 - Cream
 - Olive oil
 - Pistaccios
+- Stracciatella
+- Pesto de pistaccio
 
 Enjoy your meal !
