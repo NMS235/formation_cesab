@@ -1,0 +1,14 @@
+---
+title: "Tartuffo pizza"
+format: "html"
+---
+
+# Description
+The tartuffo pizza is an amazing cream-based pizza, that will make you salivate (and spend a lot more money than you should).
+
+# Ingredients
+- Cream
+- Olive oil
+- Pistaccios
+
+Enjoy your meal !
