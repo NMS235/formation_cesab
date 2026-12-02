@@ -1,0 +1,16 @@
+---
+title: "Tartufo pizza"
+format: html
+---
+__Recipe__
+
+_ingredients_
+
+- Cepes
+- tomatoe sauce 
+- parmigiano 
+- tartufo olive oil 
+- basil 
+- mozzarella di buffala
+
+
